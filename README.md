@@ -45,4 +45,7 @@ Then open http://localhost:8765
 
 ## Hosting
 
-Any static host works: Netlify (drag & drop the `site` folder), GitHub Pages, Cloudflare Pages, or a classic hosting plan via FTP.
+The site is published with GitHub Pages at https://fedesart.github.io/fabio-sartori-website/
+
+`.github/workflows/pages.yml` deploys only the `site/` folder on every push to `main`
+(the README, scripts and notes are not published). Deployments are listed in the repo's **Actions** tab.
