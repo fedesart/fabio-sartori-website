@@ -1,0 +1,11 @@
+# Original photos (large; the web-ready versions are in site/img)
+pictures/
+fabiosar1962/
+
+# OS / editor / tooling
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.claude/settings.local.json
